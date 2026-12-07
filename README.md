@@ -1,9 +1,5 @@
 # 💻 Eai, eu sou a Inzã!
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Desenvolvedor+de+software;Android+%26+Engenharia+Reversa;Criando+projetos+com+código;Revivendo+softwares+esquecidos](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=00C853\&center=true\&vCenter=true\&width=600\&lines=Desenvolvedor+de+software;Android+%26+Engenharia+Reversa;Criando+projetos+com+código;Revivendo+softwares+esquecidos)" /> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Palmeiras-00A859?style=for-the-badge&logo=palmeiras&logoColor=white](https://img.shields.io/badge/Palmeiras-00A859?style=for-the-badge\&logo=palmeiras\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Tecnologia-Minha%20paixão-111111?style=for-the-badge](https://img.shields.io/badge/Tecnologia-Minha%20paixão-111111?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Código%20Aberto-♥-green?style=for-the-badge](https://img.shields.io/badge/Código%20Aberto-♥-green?style=for-the-badge)" /> \</p>
-
 ---
 
 ### Sobre mim
