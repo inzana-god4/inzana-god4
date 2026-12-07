@@ -1,91 +1,72 @@
-# 💻 Hey, I'm Inzã!
+# 💻 Eai, eu sou a Inzã!
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Software+Developer;Android+%26+Reverse+Engineering;Building+things+with+code;Preserving+forgotten+software" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Desenvolvedor+de+software;Android+%26+Engenharia+Reversa;Criando+projetos+com+código;Revivendo+softwares+esquecidos](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=00C853\&center=true\&vCenter=true\&width=600\&lines=Desenvolvedor+de+software;Android+%26+Engenharia+Reversa;Criando+projetos+com+código;Revivendo+softwares+esquecidos)" /> \</p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Palmeiras-00A859?style=for-the-badge&logo=palmeiras&logoColor=white" />
-  <img src="https://img.shields.io/badge/Technology-My%20passion-111111?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open%20Source-♥-green?style=for-the-badge" />
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Palmeiras-00A859?style=for-the-badge&logo=palmeiras&logoColor=white](https://img.shields.io/badge/Palmeiras-00A859?style=for-the-badge\&logo=palmeiras\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Tecnologia-Minha%20paixão-111111?style=for-the-badge](https://img.shields.io/badge/Tecnologia-Minha%20paixão-111111?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Código%20Aberto-♥-green?style=for-the-badge](https://img.shields.io/badge/Código%20Aberto-♥-green?style=for-the-badge)" /> \</p>
 
 ---
 
-### 👨‍💻 About me
+### Sobre mim
 
-Hi! I'm **Inzã**, a developer and technology enthusiast interested in software development, Android, reverse engineering and digital preservation.
+Olá! Sou **Inzã**, desenvolvedora e entusiasta de tecnologia, interessada em desenvolvimento de software, Android, engenharia reversa e preservação digital.
 
-I enjoy exploring how software works, experimenting with different technologies and bringing forgotten projects back to life.
+Gosto de explorar como os softwares funcionam, experimentar diferentes tecnologias e trazer projetos esquecidos de volta à vida.
 
-- 💻 Interested in software development and reverse engineering.
-- 📱 Exploring Android development and APK modification.
-- 🔍 Learning about software analysis and legacy applications.
-- 🛠️ Building personal projects and experimental tools.
-- 🌱 Always learning something new.
-- ⚽ Palmeiras supporter. Avanti Palestra! 💚
+-  Interessado em desenvolvimento de software e engenharia reversa.
+-  Explorando o desenvolvimento Android e a modificação de APKs.
+-  Aprendendo sobre análise de software e aplicações antigas.
+-  Desenvolvendo projetos pessoais e ferramentas experimentais.
+-  Sempre aprendendo algo novo.
+- ⚽ Palmeirense. Avanti Palestra! 💚
 
-### ⚙️ Technologies & Tools
+### Tecnologias e ferramentas
 
-**Programming languages**
+**Linguagens de programação**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,powershell" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,js,powershell](https://skillicons.dev/icons?i=python,java,js,powershell)" /> \</p>
 
-**Tools & Platforms**
+**Ferramentas e plataformas**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,git,github,linux,windows" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=androidstudio,git,github,linux,windows](https://skillicons.dev/icons?i=androidstudio,git,github,linux,windows)" />
+\</p>
 
-Also interested in:
+Também tenho interesse em:
+
 - Kivy
 - Smali
 - Ghidra
 - dnSpy
 - APKTool
-- Android reverse engineering
+- Engenharia reversa Android
+- mods
 
-### 🚀 Featured Projects
+### Áreas de interesse
 
-| Project | Description |
-|---|---|
-| [AutoDev Tools 2026](https://github.com/inzana-god4/AutoDev-Tools-2026) | A tribute and revival of AutoDev Tools 2015. |
-| Circuitos: Caos Controlado | An educational project about electronic circuits using Python and Kivy. |
-| Android Experiments | Exploring Android applications, APK modification and software analysis. |
+- Engenharia Reversa
+- Desenvolvimento Android
+- Preservação de Software
+- Código Aberto
+- Aplicações Desktop
+- Eletrônica e Arduino
+- Desenvolvimento de Jogos
 
-### 🔬 Interests
+### Estatísticas do GitHub
 
-- Reverse Engineering
-- Android Development
-- Software Preservation
-- Open Source
-- Desktop Applications
-- Electronics & Arduino
-- Game Development
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=inzana-god4&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=inzana-god4\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=inzana-god4&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=inzana-god4\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117)" height="165" /> \</p>
 
-### 📊 GitHub Statistics
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=inzana-god4&theme=dark&hide_border=true&background=0D1117](https://github-readme-streak-stats.herokuapp.com/?user=inzana-god4\&theme=dark\&hide_border=true\&background=0D1117)" /> \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=inzana-god4&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=inzana-god4&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117" height="165" />
-</p>
+### Um pouco mais sobre mim
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=inzana-god4&theme=dark&hide_border=true&background=0D1117" />
-</p>
+> "A tecnologia não se resume a criar algo novo. Às vezes, também significa trazer de volta algo que foi esquecido."
 
-### 💚 A little more about me
+**Futebol, tecnologia e programação. Esse é o meu mundo.**
 
-> "Technology is not just about creating something new. Sometimes, it's about bringing something forgotten back to life."
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/AVANTI%20PALESTRA-💚-00A859?style=for-the-badge](https://img.shields.io/badge/AVANTI%20PALESTRA-💚-00A859?style=for-the-badge)" />
+\</p>
 
-**Football, technology and code. That's my world.**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AVANTI%20PALESTRA-💚-00A859?style=for-the-badge" />
-</p>
-
-<p align="center">
-  Thanks for visiting my profile! :)
-</p>
+\<p align="center">
+&#x20; Obrigado por visitar meu perfil! :)
+\</p>
